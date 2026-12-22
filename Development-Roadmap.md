@@ -17,9 +17,9 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 | Phase | Name | Status | Depends On |
 |:-----:|------|:------:|------------|
-| 1 | Project Foundation | In Progress | - |
+| 1 | Project Foundation | Completed | - |
 | 2 | Core Engine Architecture | Completed | 1 |
-| 3 | Cross-Platform Foundation | Not Started | 1 |
+| 3 | Cross-Platform Foundation | In Progress | 1 |
 | 4 | Junk Detection System | Not Started | 2, 3 |
 | 5 | Scanning Engine | Not Started | 2, 3, 4 |
 | 6 | Cleaning Engine | Not Started | 2, 3, 4, 5 |
@@ -38,7 +38,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A clean, documented, compilable Rust library crate.
 
-**Status:** In Progress
+**Status:** Completed
 
 | # | Task | Status |
 |:-:|------|:------:|
@@ -90,11 +90,11 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A consistent cross-platform foundation.
 
-**Status:** Not Started
+**Status:** In Progress
 
 | # | Task | Status |
 |:-:|------|:------:|
-| 1 | Windows support | ⬜ |
+| 1 | Windows support | ✅ |
 | 2 | Linux support | ⬜ |
 | 3 | macOS support | ⬜ |
 | 4 | Platform detection | ⬜ |
