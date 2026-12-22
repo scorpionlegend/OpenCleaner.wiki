@@ -70,7 +70,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | # | Task | Status |
 |:-:|------|:------:|
 | 1 | Engine initialization | ✅ |
-| 2 | Engine configuration | ⬜ |
+| 2 | Engine configuration | ✅ |
 | 3 | Public API design | ⬜ |
 | 4 | Error handling refinement | ⬜ |
 | 5 | Logging and diagnostics integration | ⬜ |
