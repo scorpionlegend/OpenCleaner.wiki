@@ -50,8 +50,8 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 6 | Create initial documentation (README, Wiki) | ✅ |
 | 7 | Define supported operating systems and architectures | ✅ |
 | 8 | Establish coding conventions (`rustfmt` / `clippy` config) | ✅ |
-| 9 | Establish MSRV policy and enforce it in CI | ⬜ |
-| 10 | Set up CI (build + test on Windows, Linux, macOS) | ⬜ |
+| 9 | Establish MSRV policy and enforce it in CI | ✅ |
+| 10 | Set up CI (build + test on Windows, Linux, macOS) | ✅ |
 
 **Completion criteria:** `cargo build` succeeds on Windows, Linux and macOS; docs exist; MSRV policy documented and enforced in CI.
 
