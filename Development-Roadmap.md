@@ -128,7 +128,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 6 | Cache identification | ✅ |
 | 7 | Log file identification | ✅ |
 | 8 | Application leftover identification | ✅ |
-| 9 | Detection confidence and categorization | ⬜ |
+| 9 | Detection confidence and categorization | ✅ |
 | 10 | False-positive prevention | ⬜ |
 
 **Completion criteria:** Detection never flags a file on extension alone; confidence reported per item; false-positive cases covered by tests.
