@@ -125,7 +125,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 3 | File extension analysis | ✅ |
 | 4 | Directory-based detection | ✅ |
 | 5 | Temporary file identification | ✅ |
-| 6 | Cache identification | ⬜ |
+| 6 | Cache identification | ✅ |
 | 7 | Log file identification | ⬜ |
 | 8 | Application leftover identification | ⬜ |
 | 9 | Detection confidence and categorization | ⬜ |
