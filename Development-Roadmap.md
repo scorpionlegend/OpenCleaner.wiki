@@ -123,7 +123,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 1 | Rule-based detection | ✅ |
 | 2 | File metadata analysis | ✅ |
 | 3 | File extension analysis | ✅ |
-| 4 | Directory-based detection | ⬜ |
+| 4 | Directory-based detection | ✅ |
 | 5 | Temporary file identification | ⬜ |
 | 6 | Cache identification | ⬜ |
 | 7 | Log file identification | ⬜ |
