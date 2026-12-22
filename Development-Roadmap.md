@@ -116,7 +116,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A reliable junk detection system.
 
-**Status:** Not Started
+**Status:** Completed
 
 | # | Task | Status |
 |:-:|------|:------:|
