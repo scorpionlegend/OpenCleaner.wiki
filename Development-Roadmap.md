@@ -20,7 +20,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 1 | Project Foundation | Completed | - |
 | 2 | Core Engine Architecture | Completed | 1 |
 | 3 | Cross-Platform Foundation | Completed | 1 |
-| 4 | Junk Detection System | In Progress | 2, 3 |
+| 4 | Junk Detection System | Completed | 2, 3 |
 | 5 | Scanning Engine | Not Started | 2, 3, 4 |
 | 6 | Cleaning Engine | Not Started | 2, 3, 4, 5 |
 | 7 | Native Plugin Architecture | Not Started | 2, 5 |
@@ -129,7 +129,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 7 | Log file identification | ✅ |
 | 8 | Application leftover identification | ✅ |
 | 9 | Detection confidence and categorization | ✅ |
-| 10 | False-positive prevention | ⬜ |
+| 10 | False-positive prevention | ✅ |
 
 **Completion criteria:** Detection never flags a file on extension alone; confidence reported per item; false-positive cases covered by tests.
 
