@@ -19,7 +19,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 |:-----:|------|:------:|------------|
 | 1 | Project Foundation | Completed | - |
 | 2 | Core Engine Architecture | Completed | 1 |
-| 3 | Cross-Platform Foundation | In Progress | 1 |
+| 3 | Cross-Platform Foundation | Completed | 1 |
 | 4 | Junk Detection System | Not Started | 2, 3 |
 | 5 | Scanning Engine | Not Started | 2, 3, 4 |
 | 6 | Cleaning Engine | Not Started | 2, 3, 4, 5 |
@@ -90,7 +90,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A consistent cross-platform foundation.
 
-**Status:** In Progress
+**Status:** Completed
 
 | # | Task | Status |
 |:-:|------|:------:|
@@ -101,8 +101,8 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 5 | Temporary directory discovery | ✅ |
 | 6 | Cache directory discovery | ✅ |
 | 7 | Platform-specific path handling | ✅ |
-| 8 | Permission handling | ⬜ |
-| 9 | Filesystem compatibility | ⬜ |
+| 8 | Permission handling | ✅ |
+| 9 | Filesystem compatibility | ✅ |
 
 **Completion criteria:** Directory discovery tested on all three platforms; system-directory guards verified.
 
