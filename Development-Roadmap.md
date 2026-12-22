@@ -18,7 +18,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | Phase | Name | Status | Depends On |
 |:-----:|------|:------:|------------|
 | 1 | Project Foundation | In Progress | - |
-| 2 | Core Engine Architecture | In Progress | 1 |
+| 2 | Core Engine Architecture | Completed | 1 |
 | 3 | Cross-Platform Foundation | Not Started | 1 |
 | 4 | Junk Detection System | Not Started | 2, 3 |
 | 5 | Scanning Engine | Not Started | 2, 3, 4 |
@@ -65,7 +65,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A functioning engine foundation ready for scanning functionality.
 
-**Status:** In Progress
+**Status:** Completed
 
 | # | Task | Status |
 |:-:|------|:------:|
@@ -76,7 +76,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 5 | Logging and diagnostics integration | ✅ |
 | 6 | Internal module organization | ✅ |
 | 7 | Shared data structures | ✅ |
-| 8 | Platform abstraction layer | ⬜ |
+| 8 | Platform abstraction layer | ✅ |
 
 **Completion criteria:** Engine can be constructed and configured; error types documented; platform abstraction compiles on all three OSes.
 
