@@ -149,7 +149,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 |:-:|------|:------:|
 | 1 | Recursive directory scanning | ✅ |
 | 2 | Efficient filesystem traversal | ✅ |
-| 3 | Scan configuration | ⬜ |
+| 3 | Scan configuration | ✅ |
 | 4 | Exclusion rules | ⬜ |
 | 5 | Scan progress reporting | ⬜ |
 | 6 | Cancellation support | ⬜ |
