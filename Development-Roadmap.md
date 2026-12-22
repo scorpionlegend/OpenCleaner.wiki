@@ -49,7 +49,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 5 | Add the MIT License | [x] |
 | 6 | Create initial documentation (README, Wiki) | [x] |
 | 7 | Define supported operating systems and architectures | [x] |
-| 8 | Establish coding conventions (`rustfmt` / `clippy` config) | [ ] |
+| 8 | Establish coding conventions (`rustfmt` / `clippy` config) | [x] |
 | 9 | Establish MSRV policy and enforce it in CI | [ ] |
 | 10 | Set up CI (build + test on Windows, Linux, macOS) | [ ] |
 
@@ -353,3 +353,4 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | Configurable rule file formats | e.g. TOML rule packs |
 | Concurrency strategy for large scans | Evaluate in Phase 9 |
 | crates.io publication automation | CI-based release in Phase 12 |
+
