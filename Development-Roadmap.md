@@ -287,7 +287,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 7 | Safety tests | ✅ |
 | 7 | Safety tests | ✅ |
 | 8 | Regression tests | ✅ |
-| 9 | Performance benchmarks | ⬜ |
+| 9 | Performance benchmarks | ✅ |
 
 **Safety requirement:** Never run destructive tests against the host operating system's actual system directories. Use isolated temporary test environments.
 
