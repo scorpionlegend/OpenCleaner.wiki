@@ -181,7 +181,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 6 | File locking handling | ✅ |
 | 7 | Error recovery | ✅ |
 | 8 | Cleaning reports | ✅ |
-| 9 | Dry-run functionality | ⬜ |
+| 9 | Dry-run functionality | ✅ |
 | 10 | Safe handling of symbolic links and filesystem boundaries | ⬜ |
 
 **Completion criteria:** No deletion without approval; dry-run is the default; symlink and boundary tests pass.
