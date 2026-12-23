@@ -176,7 +176,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 1 | Cleaning operation planning | ✅ |
 | 2 | User/application approval workflow | ✅ |
 | 3 | File deletion | ✅ |
-| 4 | Directory cleanup | ⬜ |
+| 4 | Directory cleanup | ✅ |
 | 5 | Permission validation | ⬜ |
 | 6 | File locking handling | ⬜ |
 | 7 | Error recovery | ⬜ |
