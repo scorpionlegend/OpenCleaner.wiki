@@ -151,7 +151,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 2 | Efficient filesystem traversal | ✅ |
 | 3 | Scan configuration | ✅ |
 | 4 | Exclusion rules | ✅ |
-| 5 | Scan progress reporting | ⬜ |
+| 5 | Scan progress reporting | ✅ |
 | 6 | Cancellation support | ⬜ |
 | 7 | File metadata collection | ⬜ |
 | 8 | Storage calculations | ⬜ |
