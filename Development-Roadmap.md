@@ -258,7 +258,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 1 | Optimize filesystem traversal | ✅ |
 | 2 | Reduce unnecessary filesystem operations | ✅ |
 | 3 | Optimize memory consumption | ✅ |
-| 4 | Improve large-directory scanning | ⬜ |
+| 4 | Improve large-directory scanning | ✅ |
 | 5 | Evaluate concurrency | ⬜ |
 | 6 | Benchmark scanning performance | ⬜ |
 | 7 | Benchmark cleaning performance | ⬜ |
