@@ -26,7 +26,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 7 | Native Plugin Architecture | Completed | 2, 5 |
 | 8 | Advanced Cleaning Capabilities | Completed | 6 |
 | 9 | Performance & Optimization | Completed | 5, 6 |
-| 10 | Testing & Quality Assurance | Not Started | all previous |
+| 10 | Testing & Quality Assurance | In Progress | all previous |
 | 11 | Documentation & Developer Experience | Not Started | all previous |
 | 12 | Release Preparation | Not Started | all previous |
 
@@ -279,7 +279,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 | # | Task | Status |
 |:-:|------|:------:|
-| 1 | Unit tests | ⬜ |
+| 1 | Unit tests | ✅ |
 | 2 | Integration tests | ⬜ |
 | 3 | Cross-platform tests | ⬜ |
 | 4 | Plugin tests | ⬜ |
