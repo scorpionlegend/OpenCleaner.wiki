@@ -260,7 +260,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 3 | Optimize memory consumption | ✅ |
 | 4 | Improve large-directory scanning | ✅ |
 | 5 | Evaluate concurrency | ✅ |
-| 6 | Benchmark scanning performance | ⬜ |
+| 6 | Benchmark scanning performance | ✅ |
 | 7 | Benchmark cleaning performance | ⬜ |
 
 **Completion criteria:** Benchmarks show measurable improvement over the Phase 5/6 baseline.
