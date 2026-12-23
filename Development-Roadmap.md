@@ -178,7 +178,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 3 | File deletion | ✅ |
 | 4 | Directory cleanup | ✅ |
 | 5 | Permission validation | ✅ |
-| 6 | File locking handling | ⬜ |
+| 6 | File locking handling | ✅ |
 | 7 | Error recovery | ⬜ |
 | 8 | Cleaning reports | ⬜ |
 | 9 | Dry-run functionality | ⬜ |
