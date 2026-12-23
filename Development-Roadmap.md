@@ -21,7 +21,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 2 | Core Engine Architecture | Completed | 1 |
 | 3 | Cross-Platform Foundation | Completed | 1 |
 | 4 | Junk Detection System | Completed | 2, 3 |
-| 5 | Scanning Engine | In Progress | 2, 3, 4 |
+| 5 | Scanning Engine | Completed | 2, 3, 4 |
 | 6 | Cleaning Engine | Not Started | 2, 3, 4, 5 |
 | 7 | Native Plugin Architecture | Not Started | 2, 5 |
 | 8 | Advanced Cleaning Capabilities | Not Started | 6 |
@@ -143,7 +143,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A reusable scanning API capable of identifying potential junk.
 
-**Status:** Not Started
+**Status:** Completed
 
 | # | Task | Status |
 |:-:|------|:------:|
@@ -155,7 +155,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 6 | Cancellation support | ✅ |
 | 7 | File metadata collection | ✅ |
 | 8 | Storage calculations | ✅ |
-| 9 | Scan result reporting | ⬜ |
+| 9 | Scan result reporting | ✅ |
 
 **Completion criteria:** Scans respect exclusions, support cancellation and report totals; baseline benchmark recorded.
 
