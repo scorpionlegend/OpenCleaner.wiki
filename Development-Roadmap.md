@@ -23,7 +23,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 4 | Junk Detection System | Completed | 2, 3 |
 | 5 | Scanning Engine | Completed | 2, 3, 4 |
 | 6 | Cleaning Engine | Completed | 2, 3, 4, 5 |
-| 7 | Native Plugin Architecture | Not Started | 2, 5 |
+| 7 | Native Plugin Architecture | In Progress | 2, 5 |
 | 8 | Advanced Cleaning Capabilities | Not Started | 6 |
 | 9 | Performance & Optimization | Not Started | 5, 6 |
 | 10 | Testing & Quality Assurance | Not Started | all previous |
@@ -196,14 +196,14 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A working native plugin architecture.
 
-**Status:** Not Started
+**Status:** In Progress
 
 | # | Task | Status |
 |:-:|------|:------:|
 | 1 | Native plugin loading | ⬜ |
-| 2 | Plugin API | ⬜ |
-| 3 | Plugin metadata | ⬜ |
-| 4 | Plugin registration | ⬜ |
+| 2 | Plugin API | ✅ |
+| 3 | Plugin metadata | ✅ |
+| 4 | Plugin registration | ✅ |
 | 5 | Plugin discovery | ⬜ |
 | 6 | Plugin lifecycle management | ⬜ |
 | 7 | Plugin compatibility checks | ⬜ |
