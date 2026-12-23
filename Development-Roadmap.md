@@ -24,7 +24,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 5 | Scanning Engine | Completed | 2, 3, 4 |
 | 6 | Cleaning Engine | Completed | 2, 3, 4, 5 |
 | 7 | Native Plugin Architecture | Completed | 2, 5 |
-| 8 | Advanced Cleaning Capabilities | Not Started | 6 |
+| 8 | Advanced Cleaning Capabilities | In Progress | 6 |
 | 9 | Performance & Optimization | Not Started | 5, 6 |
 | 10 | Testing & Quality Assurance | Not Started | all previous |
 | 11 | Documentation & Developer Experience | Not Started | all previous |
@@ -229,7 +229,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 | # | Capability | Evaluated | Implemented |
 |:-:|------------|:--------:|:-----------:|
-| 1 | Browser cache cleaning | ⬜ | ⬜ |
+| 1 | Browser cache cleaning | ✅ | ✅ |
 | 2 | Application cache cleaning | ⬜ | ⬜ |
 | 3 | Operating-system temporary files | ⬜ | ⬜ |
 | 4 | Old log files | ⬜ | ⬜ |
