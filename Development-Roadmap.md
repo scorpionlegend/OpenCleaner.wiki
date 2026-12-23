@@ -232,7 +232,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 1 | Browser cache cleaning | ✅ | ✅ |
 | 2 | Application cache cleaning | ✅ | ✅ |
 | 3 | Operating-system temporary files | ✅ | ✅ |
-| 4 | Old log files | ⬜ | ⬜ |
+| 4 | Old log files | ✅ | ✅ |
 | 5 | Residual application files | ⬜ | ⬜ |
 | 6 | Duplicate file analysis | ⬜ | ⬜ |
 | 7 | Empty directory detection | ⬜ | ⬜ |
