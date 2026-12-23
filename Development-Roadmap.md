@@ -22,7 +22,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 3 | Cross-Platform Foundation | Completed | 1 |
 | 4 | Junk Detection System | Completed | 2, 3 |
 | 5 | Scanning Engine | Completed | 2, 3, 4 |
-| 6 | Cleaning Engine | In Progress | 2, 3, 4, 5 |
+| 6 | Cleaning Engine | Completed | 2, 3, 4, 5 |
 | 7 | Native Plugin Architecture | Not Started | 2, 5 |
 | 8 | Advanced Cleaning Capabilities | Not Started | 6 |
 | 9 | Performance & Optimization | Not Started | 5, 6 |
@@ -169,7 +169,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** A reliable cleaning engine that only removes explicitly approved targets.
 
-**Status:** Not Started
+**Status:** Completed
 
 | # | Task | Status |
 |:-:|------|:------:|
@@ -182,7 +182,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 7 | Error recovery | ✅ |
 | 8 | Cleaning reports | ✅ |
 | 9 | Dry-run functionality | ✅ |
-| 10 | Safe handling of symbolic links and filesystem boundaries | ⬜ |
+| 10 | Safe handling of symbolic links and filesystem boundaries | ✅ |
 
 **Completion criteria:** No deletion without approval; dry-run is the default; symlink and boundary tests pass.
 
