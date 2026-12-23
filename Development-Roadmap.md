@@ -234,7 +234,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 3 | Operating-system temporary files | ✅ | ✅ |
 | 4 | Old log files | ✅ | ✅ |
 | 5 | Residual application files | ✅ | ✅ |
-| 6 | Duplicate file analysis | ⬜ | ⬜ |
+| 6 | Duplicate file analysis | ✅ | ✅ |
 | 7 | Empty directory detection | ⬜ | ⬜ |
 | 8 | Configurable cleaning rules | ⬜ | ⬜ |
 | 9 | Advanced storage analysis | ⬜ | ⬜ |
