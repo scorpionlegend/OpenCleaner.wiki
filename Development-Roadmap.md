@@ -284,8 +284,8 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 3 | Cross-platform tests | ✅ |
 | 4 | Plugin tests | ✅ |
 | 6 | Permission tests | ✅ |
-| 7 | Safety tests | ⬜ |
-| 7 | Safety tests | ⬜ |
+| 7 | Safety tests | ✅ |
+| 7 | Safety tests | ✅ |
 | 8 | Regression tests | ⬜ |
 | 9 | Performance benchmarks | ⬜ |
 
