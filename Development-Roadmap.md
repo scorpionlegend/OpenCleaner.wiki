@@ -236,7 +236,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 5 | Residual application files | ✅ | ✅ |
 | 6 | Duplicate file analysis | ✅ | ✅ |
 | 7 | Empty directory detection | ✅ | ✅ |
-| 8 | Configurable cleaning rules | ⬜ | ⬜ |
+| 8 | Configurable cleaning rules | ✅ | ✅ |
 | 9 | Advanced storage analysis | ⬜ | ⬜ |
 
 **Completion criteria:** Each feature evaluated for cross-platform compatibility and cleaning safety before implementation.
