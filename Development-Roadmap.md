@@ -200,7 +200,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 | # | Task | Status |
 |:-:|------|:------:|
-| 1 | Native plugin loading | ⬜ |
+| 1 | Native plugin loading | ✅ |
 | 2 | Plugin API | ✅ |
 | 3 | Plugin metadata | ✅ |
 | 4 | Plugin registration | ✅ |
