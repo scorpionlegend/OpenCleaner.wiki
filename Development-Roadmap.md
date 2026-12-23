@@ -154,7 +154,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 5 | Scan progress reporting | ✅ |
 | 6 | Cancellation support | ✅ |
 | 7 | File metadata collection | ✅ |
-| 8 | Storage calculations | ⬜ |
+| 8 | Storage calculations | ✅ |
 | 9 | Scan result reporting | ⬜ |
 
 **Completion criteria:** Scans respect exclusions, support cancellation and report totals; baseline benchmark recorded.
