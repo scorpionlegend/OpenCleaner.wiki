@@ -208,7 +208,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 6 | Plugin lifecycle management | ✅ |
 | 7 | Plugin compatibility checks | ✅ |
 | 8 | API versioning | ✅ |
-| 9 | Plugin error handling | ⬜ |
+| 9 | Plugin error handling | ✅ |
 | 10 | Documentation for plugin developers | ⬜ |
 
 **Notes:** A carefully versioned C-compatible ABI boundary is used for dynamically loaded native plugins. Plugins execute in-process and are **not sandboxed**, so trust controls and validation are required.
