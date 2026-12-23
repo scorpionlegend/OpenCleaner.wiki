@@ -205,7 +205,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 3 | Plugin metadata | ✅ |
 | 4 | Plugin registration | ✅ |
 | 5 | Plugin discovery | ✅ |
-| 6 | Plugin lifecycle management | ⬜ |
+| 6 | Plugin lifecycle management | ✅ |
 | 7 | Plugin compatibility checks | ⬜ |
 | 8 | API versioning | ⬜ |
 | 9 | Plugin error handling | ⬜ |
