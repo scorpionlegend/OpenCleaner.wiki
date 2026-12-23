@@ -280,7 +280,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | # | Task | Status |
 |:-:|------|:------:|
 | 1 | Unit tests | ✅ |
-| 2 | Integration tests | ⬜ |
+| 2 | Integration tests | ✅ |
 | 3 | Cross-platform tests | ⬜ |
 | 4 | Plugin tests | ⬜ |
 | 5 | Filesystem edge-case tests | ⬜ |
