@@ -27,7 +27,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 8 | Advanced Cleaning Capabilities | Completed | 6 |
 | 9 | Performance & Optimization | Completed | 5, 6 |
 | 10 | Testing & Quality Assurance | In Progress | all previous |
-| 11 | Documentation & Developer Experience | Not Started | all previous |
+| 11 | Documentation & Developer Experience | In Progress | all previous |
 | 12 | Release Preparation | Not Started | all previous |
 
 ---
