@@ -28,7 +28,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 9 | Performance & Optimization | Completed | 5, 6 |
 | 10 | Testing & Quality Assurance | Completed | all previous |
 | 11 | Documentation & Developer Experience | Completed | all previous |
-| 12 | Release Preparation | In Progress | all previous |
+| 12 | Release Preparation | Completed | all previous |
 
 ---
 
@@ -324,7 +324,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 
 **Deliverable:** OpenCleaner ready for public adoption.
 
-**Status:** In Progress
+**Status:** Completed
 
 | # | Task | Status |
 |:-:|------|:------:|
@@ -338,7 +338,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 8 | Prepare changelog | ✅ |
 | 9 | Tag the release | ✅ |
 | 10 | Publish to crates.io | ✅ |
-| 11 | Publish GitHub release | ⬜ |
+| 11 | Publish GitHub release | ✅ |
 
 **Dependencies:** All previous phases.
 
