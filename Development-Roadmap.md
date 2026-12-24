@@ -335,7 +335,7 @@ OpenCleaner development is organized into clearly defined phases. This is the ca
 | 5 | Run complete test suite | ✅ |
 | 6 | Verify supported platforms | ✅ |
 | 7 | Review security considerations | ✅ |
-| 8 | Prepare changelog | ⬜ |
+| 8 | Prepare changelog | ✅ |
 | 9 | Tag the release | ⬜ |
 | 10 | Publish to crates.io | ⬜ |
 | 11 | Publish GitHub release | ⬜ |
